@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPX Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="map-container">
+        <div id="map"></div>
+        <div id="pano"></div>
+    </div>
+    <div id="sidebar">
+        <h1>GPX Viewer</h1>
+        <input type="file" id="gpx-file" accept=".gpx">
+        <hr>
+        <input type="text" id="gpx-url" placeholder="Google Drive Share URL">
+        <button id="load-url">Load from URL</button>
+    </div>
+    <script src="app.js"></script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCFngss2_ABcoNezZX2KzecnQ--sNF7zWI&callback=initMap"></script>
+</body>
+</html>
